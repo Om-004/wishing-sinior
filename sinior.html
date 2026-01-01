@@ -1,0 +1,974 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy New Year 2026 | Alumni Wishes</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #1a365d;
+            --secondary-color: #d4af37;
+            --accent-color: #c53030;
+            --light-color: #f7fafc;
+            --dark-color: #2d3748;
+            --gradient-bg: linear-gradient(135deg, #1a365d 0%, #2d3748 100%);
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            --transition: all 0.3s ease;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: var(--dark-color);
+            background-color: #f5f7fa;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header & Navigation */
+        header {
+            background: var(--gradient-bg);
+            color: white;
+            padding: 20px 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            box-shadow: var(--shadow);
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo i {
+            color: var(--secondary-color);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        nav li {
+            margin-left: 30px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition);
+            position: relative;
+            padding-bottom: 5px;
+        }
+
+        nav a:hover {
+            color: var(--secondary-color);
+        }
+
+        nav a:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            background: var(--secondary-color);
+            left: 0;
+            bottom: 0;
+            transition: var(--transition);
+        }
+
+        nav a:hover:after {
+            width: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: var(--gradient-bg);
+            color: white;
+            padding: 150px 0 100px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiB2aWV3Qm94PSIwIDAgMTI4MCAxNDAiIHByZXNlcnZlQXNwZWN0UmF0aW89Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGcgZmlsbD0iIzAwMDAwMCIgZmlsbC1vcGFjaXR5PSIwLjEiPjxwYXRoIGQ9Ik0wIDU2TDM0IDcwLjVMMjAgMTQwSDBNMTI4MCAwTDEyNDYgNTBMOTYwIDE0MEgwVjU2WiIvPjwvZz48L3N2Zz4=');
+            opacity: 0.1;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            color: white;
+        }
+
+        .hero h1 span {
+            color: var(--secondary-color);
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            opacity: 0.9;
+        }
+
+        .year-display {
+            font-size: 8rem;
+            font-weight: 800;
+            color: rgba(255, 255, 255, 0.1);
+            position: absolute;
+            bottom: -30px;
+            right: 10%;
+            user-select: none;
+        }
+
+        /* Sections */
+        section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+        }
+
+        .section-title h2 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            display: inline-block;
+        }
+
+        .section-title h2:after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 3px;
+            background: var(--secondary-color);
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        /* Senior Sir Section */
+        .senior-section {
+            background-color: white;
+        }
+
+        .senior-card {
+            background: white;
+            border-radius: 15px;
+            padding: 40px;
+            box-shadow: var(--shadow);
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            overflow: hidden;
+            border-left: 5px solid var(--secondary-color);
+        }
+
+        .senior-card:before {
+            content: '2026';
+            position: absolute;
+            font-size: 12rem;
+            font-weight: 800;
+            color: rgba(26, 54, 93, 0.03);
+            bottom: -50px;
+            right: 20px;
+            z-index: 0;
+        }
+
+        .senior-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 30px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .senior-icon {
+            width: 100px;
+            height: 100px;
+            background: var(--gradient-bg);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 25px;
+            flex-shrink: 0;
+        }
+
+        .senior-icon i {
+            font-size: 3rem;
+            color: var(--secondary-color);
+        }
+
+        .senior-info h3 {
+            font-size: 2rem;
+            color: var(--primary-color);
+            margin-bottom: 5px;
+        }
+
+        .senior-info p {
+            color: var(--dark-color);
+            opacity: 0.8;
+        }
+
+        .message-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .message-content p {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+
+        .signature {
+            text-align: right;
+            margin-top: 30px;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.3rem;
+            color: var(--primary-color);
+        }
+
+        /* Batchmates Section */
+        .batchmates-section {
+            background-color: #f8f9fa;
+        }
+
+        .batchmates-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .batchmate-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .batchmate-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+        }
+
+        .batchmate-header {
+            background: var(--gradient-bg);
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        .batchmate-header i {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            color: var(--secondary-color);
+        }
+
+        .batchmate-header h3 {
+            font-size: 1.5rem;
+            margin-bottom: 5px;
+        }
+
+        .batchmate-content {
+            padding: 25px;
+        }
+
+        .batchmate-content p {
+            margin-bottom: 20px;
+        }
+
+        /* Memories Section */
+        .memories-section {
+            background-color: white;
+        }
+
+        .memories-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .memory-item {
+            width: 180px;
+            height: 180px;
+            border-radius: 10px;
+            overflow: hidden;
+            position: relative;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .memory-item:hover {
+            transform: scale(1.05);
+        }
+
+        .memory-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .memory-item:after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to bottom, transparent 50%, rgba(0, 0, 0, 0.7) 100%);
+        }
+
+        .memory-text {
+            position: absolute;
+            bottom: 10px;
+            left: 0;
+            width: 100%;
+            text-align: center;
+            color: white;
+            z-index: 1;
+            padding: 0 10px;
+            font-size: 0.9rem;
+        }
+
+        /* Wishes Board */
+        .wishes-section {
+            background-color: #f8f9fa;
+        }
+
+        .wishes-form {
+            max-width: 600px;
+            margin: 0 auto 50px;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: var(--shadow);
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            color: var(--primary-color);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 1rem;
+            transition: var(--transition);
+        }
+
+        .form-control:focus {
+            border-color: var(--primary-color);
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(26, 54, 93, 0.1);
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--primary-color);
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 8px;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 500;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .btn:hover {
+            background: var(--secondary-color);
+            color: var(--primary-color);
+        }
+
+        .wishes-board {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: var(--shadow);
+            max-height: 400px;
+            overflow-y: auto;
+        }
+
+        .wish-item {
+            padding: 20px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .wish-item:last-child {
+            border-bottom: none;
+        }
+
+        .wish-author {
+            font-weight: 600;
+            color: var(--primary-color);
+            margin-bottom: 5px;
+        }
+
+        .wish-message {
+            color: var(--dark-color);
+        }
+
+        /* Footer */
+        footer {
+            background: var(--gradient-bg);
+            color: white;
+            padding: 60px 0 30px;
+        }
+
+        .footer-content {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            margin-bottom: 40px;
+        }
+
+        .footer-column {
+            flex: 1;
+            min-width: 250px;
+            margin-bottom: 30px;
+        }
+
+        .footer-column h3 {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            color: white;
+            position: relative;
+            padding-bottom: 10px;
+        }
+
+        .footer-column h3:after {
+            content: '';
+            position: absolute;
+            width: 40px;
+            height: 2px;
+            background: var(--secondary-color);
+            bottom: 0;
+            left: 0;
+        }
+
+        .footer-links li {
+            list-style: none;
+            margin-bottom: 10px;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .footer-links a:hover {
+            color: var(--secondary-color);
+            padding-left: 5px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: white;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .social-links a:hover {
+            background: var(--secondary-color);
+            color: var(--primary-color);
+            transform: translateY(-3px);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Styles */
+        @media (max-width: 992px) {
+            .hero h1 {
+                font-size: 2.8rem;
+            }
+            
+            .year-display {
+                font-size: 6rem;
+            }
+            
+            .batchmates-grid {
+                grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            }
+        }
+
+        @media (max-width: 768px) {
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            nav ul {
+                position: fixed;
+                top: 80px;
+                left: -100%;
+                width: 100%;
+                flex-direction: column;
+                background: var(--gradient-bg);
+                padding: 20px;
+                transition: var(--transition);
+                box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+            }
+
+            nav ul.active {
+                left: 0;
+            }
+
+            nav li {
+                margin: 15px 0;
+            }
+
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .year-display {
+                font-size: 4rem;
+                right: 5%;
+            }
+            
+            .senior-header {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .senior-icon {
+                margin-right: 0;
+                margin-bottom: 20px;
+            }
+            
+            .footer-column {
+                flex: 100%;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+            
+            .section-title h2 {
+                font-size: 2rem;
+            }
+            
+            .senior-card, .wishes-form, .wishes-board {
+                padding: 25px;
+            }
+            
+            .memory-item {
+                width: 140px;
+                height: 140px;
+            }
+        }
+
+        /* Animation */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in {
+            animation: fadeInUp 0.8s ease forwards;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fas fa-graduation-cap"></i>
+                <span>Alumni 2025</span>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <nav>
+                <ul id="navMenu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#senior">Senior Sir</a></li>
+                    <li><a href="#batchmates">Batchmates</a></li>
+                    <li><a href="#memories">Memories</a></li>
+                    <li><a href="#wishes">Wishes Board</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container hero-content fade-in">
+            <h1>Happy New Year <span>2026</span></h1>
+            <p>Wishing our respected Senior Sir and all my wonderful batchmates a joyful, prosperous, and successful New Year 2026. May this year bring you all the happiness and success you deserve.</p>
+            <p>Though we've left college last year, the bonds we formed will last forever. Here's to new beginnings and cherished memories!</p>
+            <a href="#wishes" class="btn" style="margin-top: 20px;">Share Your Wish</a>
+        </div>
+        <div class="year-display">2026</div>
+    </section>
+
+    <!-- Senior Sir Section -->
+    <section class="senior-section" id="senior">
+        <div class="container">
+            <div class="section-title">
+                <h2>To Our Respected Senior Sir</h2>
+            </div>
+            <div class="senior-card fade-in">
+                <div class="senior-header">
+                    <div class="senior-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <div class="senior-info">
+                        <h3>Respected Senior Sir</h3>
+                        <p>Mentor, Guide & Inspiration</p>
+                    </div>
+                </div>
+                <div class="message-content">
+                    <p>Dear Sir,</p>
+                    <p>As we step into 2026, I want to express my deepest gratitude for your guidance and mentorship during our college years. Your wisdom, patience, and dedication have left an indelible mark on all of us.</p>
+                    <p>You taught us more than just academics; you taught us about integrity, perseverance, and the importance of lifelong learning. The values you instilled in us continue to guide our paths even after we've left the college campus.</p>
+                    <p>May this New Year bring you abundant joy, excellent health, and continued success in all your endeavors. May you continue to inspire many more generations of students as you have inspired us.</p>
+                    <p>With warm regards and deepest respect,</p>
+                    <div class="signature">Your Student</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Batchmates Section -->
+    <section class="batchmates-section" id="batchmates">
+        <div class="container">
+            <div class="section-title">
+                <h2>To My Amazing Batchmates</h2>
+            </div>
+            <div class="batchmates-grid">
+                <div class="batchmate-card fade-in">
+                    <div class="batchmate-header">
+                        <i class="fas fa-users"></i>
+                        <h3>Batch 2025</h3>
+                        <p>Friends Forever</p>
+                    </div>
+                    <div class="batchmate-content">
+                        <p>Dear Batchmates,</p>
+                        <p>What an incredible journey we shared! From those nerve-wracking first days to the bittersweet farewell, every moment with you all was special.</p>
+                        <p>As we navigate our separate paths in 2026, I carry with me the laughter, the late-night study sessions, the celebrations, and the camaraderie we shared.</p>
+                        <p>May this year bring each of you closer to your dreams. May success follow you wherever you go, and may we always find time to reconnect and celebrate our friendship.</p>
+                    </div>
+                </div>
+                <div class="batchmate-card fade-in">
+                    <div class="batchmate-header">
+                        <i class="fas fa-rocket"></i>
+                        <h3>New Beginnings</h3>
+                        <p>2026 Adventures</p>
+                    </div>
+                    <div class="batchmate-content">
+                        <p>This year marks new beginnings for all of us - new careers, new cities, new challenges, and new triumphs.</p>
+                        <p>Though we may be scattered across different paths, the bond we formed during our college years remains unbreakable.</p>
+                        <p>Let's make 2026 a year of growth, achievement, and happiness. Let's support each other from afar and celebrate each other's successes.</p>
+                        <p>Here's to staying connected no matter where life takes us!</p>
+                    </div>
+                </div>
+                <div class="batchmate-card fade-in">
+                    <div class="batchmate-header">
+                        <i class="fas fa-heart"></i>
+                        <h3>Warm Wishes</h3>
+                        <p>Health & Happiness</p>
+                    </div>
+                    <div class="batchmate-content">
+                        <p>My heartfelt wishes for each one of you:</p>
+                        <p>May 2026 bring you professional success that makes you proud.</p>
+                        <p>May you find personal happiness that fills your heart.</p>
+                        <p>May good health be your constant companion.</p>
+                        <p>May you face challenges with courage and emerge stronger.</p>
+                        <p>And may we all reunite soon to create more beautiful memories together!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Memories Section -->
+    <section class="memories-section" id="memories">
+        <div class="container">
+            <div class="section-title">
+                <h2>Cherished Memories</h2>
+            </div>
+            <div class="memories-container">
+                <div class="memory-item fade-in">
+                    <div class="memory-text">Freshers' Day</div>
+                </div>
+                <div class="memory-item fade-in" style="animation-delay: 0.2s;">
+                    <div class="memory-text">College Fest</div>
+                </div>
+                <div class="memory-item fade-in" style="animation-delay: 0.4s;">
+                    <div class="memory-text">Study Sessions</div>
+                </div>
+                <div class="memory-item fade-in" style="animation-delay: 0.6s;">
+                    <div class="memory-text">Farewell Party</div>
+                </div>
+                <div class="memory-item fade-in" style="animation-delay: 0.8s;">
+                    <div class="memory-text">Group Projects</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wishes Board Section -->
+    <section class="wishes-section" id="wishes">
+        <div class="container">
+            <div class="section-title">
+                <h2>Share Your New Year Wishes</h2>
+            </div>
+            
+            <div class="wishes-form fade-in">
+                <h3 style="text-align: center; margin-bottom: 20px; color: var(--primary-color);">Post Your Wish</h3>
+                <form id="wishForm">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" class="form-control" placeholder="Enter your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your New Year Wish</label>
+                        <textarea id="message" class="form-control" rows="4" placeholder="Share your New Year wish for our senior sir and batchmates..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn" style="width: 100%;">Post Your Wish</button>
+                </form>
+            </div>
+            
+            <div class="wishes-board fade-in" style="animation-delay: 0.3s;">
+                <h3 style="text-align: center; margin-bottom: 20px; color: var(--primary-color);">Wishes Board</h3>
+                <div id="wishesContainer">
+                    <!-- Wishes will be dynamically added here -->
+                    <div class="wish-item">
+                        <div class="wish-author">Alex Johnson</div>
+                        <div class="wish-message">Wishing our Senior Sir and all batchmates a phenomenal 2026! May this year exceed all our expectations.</div>
+                    </div>
+                    <div class="wish-item">
+                        <div class="wish-author">Priya Sharma</div>
+                        <div class="wish-message">Happy New Year to everyone! Sir, thank you for everything. Batchmates, let's stay connected always!</div>
+                    </div>
+                    <div class="wish-item">
+                        <div class="wish-author">Michael Chen</div>
+                        <div class="wish-message">Here's to new beginnings in 2026! May success and happiness follow each one of us.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Alumni 2025</h3>
+                    <p>A platform to reconnect and celebrate our journey together. Wishing everyone a prosperous and joyful New Year 2026.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#senior">Senior Sir</a></li>
+                        <li><a href="#batchmates">Batchmates</a></li>
+                        <li><a href="#memories">Memories</a></li>
+                        <li><a href="#wishes">Wishes Board</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-envelope"></i> alumni2025@example.com</li>
+                        <li><i class="fas fa-phone"></i> +1 (234) 567-8900</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Our Beloved College Campus</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025-2026 Alumni Wishes. All Rights Reserved. | Made with <i class="fas fa-heart" style="color: #ff6b6b;"></i> for our Senior Sir and Batchmates</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navMenu = document.getElementById('navMenu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            mobileMenuBtn.innerHTML = navMenu.classList.contains('active') 
+                ? '<i class="fas fa-times"></i>' 
+                : '<i class="fas fa-bars"></i>';
+        });
+        
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('nav a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+            });
+        });
+        
+        // Wish Form Submission
+        const wishForm = document.getElementById('wishForm');
+        const wishesContainer = document.getElementById('wishesContainer');
+        
+        wishForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value;
+            const message = document.getElementById('message').value;
+            
+            if (name && message) {
+                // Create new wish element
+                const wishItem = document.createElement('div');
+                wishItem.className = 'wish-item';
+                wishItem.innerHTML = `
+                    <div class="wish-author">${name}</div>
+                    <div class="wish-message">${message}</div>
+                `;
+                
+                // Add to the top of the wishes container
+                wishesContainer.insertBefore(wishItem, wishesContainer.firstChild);
+                
+                // Clear form
+                wishForm.reset();
+                
+                // Show success message
+                alert('Thank you for sharing your New Year wish!');
+            }
+        });
+        
+        // Fade-in animation on scroll
+        const fadeElements = document.querySelectorAll('.fade-in');
+        
+        const fadeInOnScroll = () => {
+            fadeElements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const elementVisible = 150;
+                
+                if (elementTop < window.innerHeight - elementVisible) {
+                    element.style.opacity = '1';
+                    element.style.transform = 'translateY(0)';
+                }
+            });
+        };
+        
+        // Set initial state for fade elements
+        fadeElements.forEach(element => {
+            element.style.opacity = '0';
+            element.style.transform = 'translateY(30px)';
+            element.style.transition = 'opacity 0.8s ease, transform 0.8s ease';
+        });
+        
+        // Check on scroll and load
+        window.addEventListener('scroll', fadeInOnScroll);
+        window.addEventListener('load', fadeInOnScroll);
+        
+        // Current year in footer
+        document.querySelector('.copyright p').innerHTML = document.querySelector('.copyright p').innerHTML.replace('2025-2026', `2025-${new Date().getFullYear()}`);
+    </script>
+</body>
+</html>
